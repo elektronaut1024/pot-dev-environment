@@ -2,6 +2,11 @@ volumes:
   wp-content-uploads:
   db-data:
   bulk:
+
+networks:
+  pot-network:
+    driver: bridge
+
 services:
   php:
     build:
@@ -9,7 +14,11 @@ services:
       dockerfile: docker/app/Dockerfile
     container_name: pot-php
     #ports:
-        #- "9003:9003"
+    #    - "9003:9003"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      - pot-network
     volumes:
       - ./:/pot/app:ro
       - bulk:/pot/bulk:rw
@@ -23,37 +32,16 @@ services:
     container_name: pot-apache
     ports:
         - "80:80"
+    networks:
+      - pot-network
     volumes:
         - ./wordpress:/pot/app/wordpress
         - wp-content-uploads:/pot/app/wordpress/wp-content/uploads:ro
-  #nginx:
-  #  build:
-  #    context: ./
-  #    dockerfile: docker/nginx/Dockerfile
-  #  container_name: pot-webserver
-  #  hostname: app
-  #  domainname: pot.internal
-  #  networks:
-  #    default:
-  #      aliases:
-  #        - app.pot.internal
-  #  ports:
-  #    - 80:80
-  #  volumes:
-  #    - ./wordpress:/pot/app/wordpress
-  #    - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
-  #  depends_on:
-  #    - php
-  #webpack:
-  #  build:
-  #    context: ./
-  #    dockerfile: docker/webpack/Dockerfile
-  #  container_name: pot-webpack
-  #  volumes:
-  #    - ./wordpress/wp-content/plugins/pot-plugin-main/:/pot/webpack:ro
   db:
     image: mariadb
     restart: always
+    networks:
+      - pot-network
     environment:
       MARIADB_ROOT_PASSWORD: pot
       MARIADB_USER: pot
@@ -65,5 +53,7 @@ services:
   adminer:
     image: adminer
     restart: always
+    networks:
+      - pot-network
     ports:
       - 8080:8080

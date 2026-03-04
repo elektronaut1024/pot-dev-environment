@@ -1,0 +1,617 @@
+﻿name;price;unit;lot;producer;origin;category;id;short_description;image;description;sku;supplier;tax;pot_id;weight;stock
+Gewürzgurken (Schweizer);3.81;370g;1;NA;NA;Antipasti und Eingelegtes;9177;bio;;;756;Pico/BioP;;;;-1
+Kokosraspel;18.18;1kg;1;NA;NA;Trockenfrüchte und Nüsse;9176;bio, IM DEPOT;;;288;Mahler & co;;;1;-1
+Tourelle;12.68;7.5dl;1;NA;NA;Getränke und Sirup;9090;bio;;;470;Domaine de la D.;;;;-1
+Zuckermais im Glas (Nur Puur);1.78;350g;1;NA;NA;Antipasti und Eingelegtes;9091;bio, IM DEPOT;;;521;Pico/BioP;;;;-1
+Linsen rot;33.27;5kg;1;NA;NA;Hülsenfrüchte;9092;bio, IM DEPOT;;;135;Biofarm;;;5;-1
+Saccotini Dinkel mit Burrata und Spinat;4.23;250g;1;NA;NA;Weiteres;9079;bio;;;625;Pico/BioP;;;;-1
+Soda;3.88;1kg;1;NA;NA;Reinigungsmittel;9080;bio;;;502;Mahler & co;;;1;-1
+Sojajoghurt Heidelbeer, bio, 400g;3.33;400g;1;NA;NA;Vegane Alternativen;9081;bio;;;320;Pico/BioP;;;;-1
+Sojajoghurt Heidelbeer-Kirsch (OHNE Zucker);3.77;400g;1;NA;NA;Vegane Alternativen;9082;bio;;;676;Pico/BioP;;;;-1
+Sojajoghurt Mango-Pfirsich, bio, 400g;3.33;400g;1;NA;NA;Vegane Alternativen;9083;bio;;;319;Pico/BioP;;;;-1
+Sojajoghurt nature, dem, 400g;2.55;400g;1;NA;NA;Vegane Alternativen;9084;Demeter;;;315;Pico/BioP;;;;-1
+Solaris;12.68;7.5dl;1;NA;NA;Getränke und Sirup;9085;bio;;;467;Domaine de la D.;;;;-1
+Spätzli Dinkel (mit Ei);3.96;300g;1;NA;NA;Weiteres;9086;bio;;;630;Pico/BioP;;;;-1
+Spätzli Nature (mit Ei);3.51;500g;1;NA;NA;Weiteres;9087;bio;;;631;Pico/BioP;;;;-1
+Tomaten halbgetr. in Öl, bio, 190g;5.13;190g;1;NA;NA;Antipasti und Eingelegtes;9088;bio, IM DEPOT;;;11;Pico/BioP;;;;-1
+Tortellini Ricotta Spinat;6.6;500g;1;NA;NA;Weiteres;9089;bio;;;632;Pico/BioP;;;;-1
+Mehl Roggen ruch;21.63;5kg;1;NA;NA;Mehl und Körner;9070;Demeter, IM DEPOT;;;158;StadtLandWinti;;;5;-1
+Mehl Weizen VK;21.63;5kg;1;NA;NA;Mehl und Körner;9071;Demeter, IM DEPOT;;;161;StadtLandWinti;;;5;-1
+Parmigiano Portion (Terra Verde);7.49;200g;1;NA;NA;Milchprodukte und Eier;9072;bio;;;605;Pico/BioP;;;;-1
+Pesto rosso (La Selva);2.47;130g;1;NA;NA;Antipasti und Eingelegtes;9073;bio;;;752;Pico/BioP;;;;-1
+Pesto rosso (Terra Verde);4.62;120g;1;NA;NA;Antipasti und Eingelegtes;9074;bio;;;753;Pico/BioP;;;;-1
+Pino Noir;12.68;7.5dl;1;NA;NA;Getränke und Sirup;9075;bio;;;466;Domaine de la D.;;;;-1
+Ravioli mit Ziegenkäse (bio verde);4.23;250g;1;NA;NA;Weiteres;9076;bio;;;628;Pico/BioP;;;;-1
+Rosé;11.2;7.5dl;1;NA;NA;Getränke und Sirup;9077;bio;;;463;Domaine de la D.;;;;-1
+Rosé;8.67;5dl;1;NA;NA;Getränke und Sirup;9078;bio;;;464;Domaine de la D.;;;;-1
+Hirseflocken;48.35;5kg;1;NA;NA;Müesli und Flocken;9060;bio;;;225;Biofarm;;;5;-1
+Hörnli hell;23.78;5kg;1;NA;NA;Teigwaren;9061;bio, IM DEPOT;;;284;Pico/BioP;;;5;-1
+Lunaris;12.68;7.5dl;1;NA;NA;Getränke und Sirup;9062;bio;;;468;Domaine de la D.;;;;-1
+Magerquark Züger 200g (laktosefrei);1.39;200g;1;NA;NA;Milchprodukte und Eier;9063;bio;;;755;Pico/BioP;;;;-1
+Mandelmus braun 200g;8.8;200g;1;NA;NA;Back-und Kochzutaten;9064;bio;;;77;Naturkostbar;;;;-1
+Mandelmus braun 500g;14.31;500g;1;NA;NA;Back-und Kochzutaten;9065;bio, IM DEPOT;;;656;Mahler & co;;;;-1
+Mandelmus weiss 200g;9.54;200g;1;NA;NA;Back-und Kochzutaten;9066;bio;;;78;Naturkostbar;;;;-1
+Maulbeeren;20.23;1kg;1;NA;NA;Trockenfrüchte und Nüsse;9067;bio, IM DEPOT;;;295;Mahler & co;;;1;-1
+Mehl Dinkel ruch;27.3;5kg;1;NA;NA;Mehl und Körner;9068;Demeter, IM DEPOT;;;166;StadtLandWinti;;;5;-1
+Mehl Dinkel VK;27.3;5kg;1;NA;NA;Mehl und Körner;9069;Demeter;;;167;StadtLandWinti;;;5;-1
+Aligoté;9.51;5dl;1;NA;NA;Getränke und Sirup;9051;bio;;;472;Domaine de la D.;;;;-1
+Aprikosen getrocknet;24.36;1kg;1;NA;NA;Trockenfrüchte und Nüsse;9052;bio, IM DEPOT;;;296;Mahler & co;;;1;-1
+Bier Euelbräu Alkoholfrei Bio 33cl;2.03;1Stk;24;NA;NA;Getränke und Sirup;9053;bio, IM DEPOT;;;103;Hako;;;;-1
+Bier Euelbräu Hell Bio 33cl;2.03;1Stk;24;NA;NA;Getränke und Sirup;9054;bio, IM DEPOT;;;104;Hako;;;;-1
+Bouillon Gemüse (mit Hefe);15.39;500g;1;NA;NA;Back-und Kochzutaten;9055;bio, IM DEPOT;;;754;Pico/BioP;;;;-1
+Bouillon Gemüse (ohne Hefe);154.55;7kg;1;NA;NA;Back-und Kochzutaten;9056;bio, IM DEPOT;;;79;Biofarm;;;7;-1
+Carmin;12.68;7.5dl;1;NA;NA;Getränke und Sirup;9057;bio;;;465;Domaine de la D.;;;;-1
+Gewürztraminer;12.68;7.5dl;1;NA;NA;Getränke und Sirup;9058;bio;;;469;Domaine de la D.;;;;-1
+Haselnüsse;17.86;1kg;1;NA;NA;Trockenfrüchte und Nüsse;9059;bio, IM DEPOT;;;293;Mahler & co;;;1;-1
+Aligoté;12.68;7.5dl;1;NA;NA;Getränke und Sirup;9050;bio;;;471;Domaine de la D.;;;;-1
+Kaffeekapseln (pro Stk);0.5;1 Stk;1;NA;NA;Kaffee und Tee;8839;bio;;;751;Onesto;;;;-1
+Hartweizenvollgriess;2.54;500g;1;NA;NA;Getreide und Ölsaat;8760;bio, IM DEPOT;;;111;Pico/BioP;;;;-1
+Repair Haircare, 5-fach Haaröl;25.9;100ml;1;NA;NA;Naturkosmetik;8683;bio;;;750;BePure;;;;-1
+Pure Clean Face, Wash & Mask, Gesichtsmaske;25.9;80g;1;NA;NA;Naturkosmetik;8674;bio;;;741;BePure;;;;-1
+Pure Clean Face, Wash & Mask, Gesichtsmaske, Refill;23.1;80g;1;NA;NA;Naturkosmetik;8675;bio;;;742;BePure;;;;-1
+Balancing Tonic, Rosenblütenwasser;20.3;100ml;1;NA;NA;Naturkosmetik;8676;bio;;;743;BePure;;;;-1
+Miracle Beauty, Face & Eye Balm;37.1;25g;1;NA;NA;Naturkosmetik;8677;bio;;;744;BePure;;;;-1
+Soothing Nectar, Hydration Serum;36.4;30ml;1;NA;NA;Naturkosmetik;8678;bio;;;745;BePure;;;;-1
+Energy Bodycare, Körperöl;26.6;100ml;1;NA;NA;Naturkosmetik;8679;bio;;;746;BePure;;;;-1
+Relax Bodycare, Körperöl;26.6;100ml;1;NA;NA;Naturkosmetik;8680;bio;;;747;BePure;;;;-1
+Fresh Bodycare, Körperöl;26.6;100ml;1;NA;NA;Naturkosmetik;8681;bio;;;748;BePure;;;;-1
+Pure Argan, Arganöl;50.4;100ml;1;NA;NA;Naturkosmetik;8682;bio;;;749;BePure;;;;-1
+Intensive Daycare, Gesichtsöl;28;30ml;1;NA;NA;Naturkosmetik;8670;bio;;;737;BePure;;;;-1
+Royal Night Serum, Gesichtsöl;33.6;30 ml;1;NA;NA;Naturkosmetik;8671;bio;;;738;BePure;;;;-1
+Brightening Eye Serum, Augenserum;32.2;10ml;1;NA;NA;Naturkosmetik;8672;bio;;;739;BePure;;;;-1
+Brightening Eye Serum, Augenserum, Rose;33.6;10ml;1;NA;NA;Naturkosmetik;8673;bio;;;740;BePure;;;;-1
+Trinkschokolade Sonnentor;24.63;700g;1;NA;NA;Back-und Kochzutaten;8531;bio;;;730;Mahler & co;;;;-1
+Bouillon Paste 200g;6.56;200g;1;NA;NA;Back-und Kochzutaten;8532;bio;;;731;Pico/BioP;;;;-1
+Zwergenwiese Bruschesto;2.61;135g;1;NA;NA;Weiteres;8533;bio;;;732;Pico/BioP;;;;-1
+Zwergenwiese Mepfel;2.1;135g;1;NA;NA;Weiteres;8534;bio;;;733;Pico/BioP;;;;-1
+Zwergenwiese Currychini;2.61;135g;1;NA;NA;Weiteres;8535;bio;;;734;Pico/BioP;;;;-1
+Zwergenwiese Tomesan;2.38;135g;1;NA;NA;Weiteres;8536;bio;;;735;Pico/BioP;;;;-1
+Magerquark Züger 250g;1.38;250g;1;NA;NA;Milchprodukte und Eier;8537;bio;;;736;Pico/BioP;;;;-1
+Hefeflocken 200g;5.99;200g;1;NA;NA;Vegane Alternativen;8530;bio;;;729;Pico/BioP;;;;-1
+Dreikönigskuchen Dinkel 3-teilig (LIEFERUNG 6.12);2.08;100g;1;NA;NA;Brot;8215;bio;;;725;Korn.Haus/Simon Crescente;;;;-1
+Dreikönigskuchen Dinkel 6-teilig (LIEFERUNG 6.12);5.39;300g;1;NA;NA;Brot;8216;bio;;;726;Korn.Haus/Simon Crescente;;;;-1
+Dreikönigskuchen Dinkel 8-teilig (LIEFERUNG 6.12);6.89;430g;1;NA;NA;Brot;8217;bio;;;727;Korn.Haus/Simon Crescente;;;;-1
+Dreikönigskuchen Dinkel 12-teilig (LIEFERUNG 6.12);8.19;570g;1;NA;NA;Brot;8218;bio;;;728;Korn.Haus/Simon Crescente;;;;-1
+Dreikönigskuchen Weizen 3-teilig (LIEFERUNG 6.12);2.01;100g;1;NA;NA;Brot;8211;bio;;;721;Korn.Haus/Simon Crescente;;;;-1
+Dreikönigskuchen Weizen 6-teilig (LIEFERUNG 6.12);5.24;300g;1;NA;NA;Brot;8212;bio;;;722;Korn.Haus/Simon Crescente;;;;-1
+Dreikönigskuchen Weizen 8-teilig (LIEFERUNG 6.12);6.75;430g;1;NA;NA;Brot;8213;bio;;;723;Korn.Haus/Simon Crescente;;;;-1
+Dreikönigskuchen Weizen 12-teilig (LIEFERUNG 6.12);7.68;570g;1;NA;NA;Brot;8214;bio;;;724;Korn.Haus/Simon Crescente;;;;-1
+Kaki getrocknet;67.63;1kg;1;NA;NA;Trockenfrüchte und Nüsse;8098;;;;720;Gerda Schweizer;;;1;-1
+Zitronensaft (Beutelsbacher);3.96;700ml;1;NA;NA;Back-und Kochzutaten;7993;bio;;;718;Pico/BioP;;;;-1
+Dukkah;25.27;1kg;1;NA;NA;Back-und Kochzutaten;7994;bio;;;719;Soul Spice;;;1;-1
+Gewürzgurken (Schweizer);4.89;720ml;1;NA;NA;Antipasti und Eingelegtes;7980;bio;;;717;Pico/BioP;;;;-1
+Brunsli-Teig (CH, Plüss Bäckerei);8.85;350g;1;NA;NA;Weiteres;7882;bio;;;714;Pico/BioP;;;;-1
+Zimtsterne-Teig (CH, Plüss Bäckerei);8.85;350g;1;NA;NA;Weiteres;7883;bio;;;715;Pico/BioP;;;;-1
+Mailänderli-Teig (CH, Plüss Bäckerei);5.87;350g;1;NA;NA;Weiteres;7884;bio;;;716;Pico/BioP;;;;-1
+Kaugummi;64.46;1kg;1;NA;NA;Weiteres;7680;bio, IM DEPOT;;;713;Styrum;;;1;-1
+Grittibänz Weizen 500g (Lieferung 5.12);9.19;500g;1;NA;NA;Brot;7661;bio;;;709;Korn.Haus/Simon Crescente;;;;-1
+Grittibänz Dinkel 100g (Lieferung 5.12);2.96;100g;1;NA;NA;Brot;7662;bio;;;710;Korn.Haus/Simon Crescente;;;;-1
+Grittibänz Dinkel 300g (Lieferung 5.12);6.24;300g;1;NA;NA;Brot;7663;bio;;;711;Korn.Haus/Simon Crescente;;;;-1
+Grittibänz Dinkel 500g (Lieferung 5.12);9.41;500g;1;NA;NA;Brot;7664;bio;;;712;Korn.Haus/Simon Crescente;;;;-1
+Grittibänz Weizen 100g (Lieferung 5.12);2.75;100g;1;NA;NA;Brot;7659;bio;;;707;Korn.Haus/Simon Crescente;;;;-1
+Grittibänz Weizen 300g (Lieferung 5.12);6.02;300g;1;NA;NA;Brot;7660;bio;;;708;Korn.Haus/Simon Crescente;;;;-1
+Bulgur Weizen;3.2;500g;1;NA;NA;Getreide und Ölsaat;7657;bio;;;112;Pico/BioP;;;;-1
+Tofu geräuchert Mandel-Sesam, Taifun, 200g;3.38;200g;1;NA;NA;Vegane Alternativen;7658;bio;;;706;Pico/BioP;;;;-1
+Blumenkohl;4.23;500g;1;NA;NA;Gemüse und Früchte;7540;Demeter;;;87;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Wacholderbeeren;49.46;1kg;1;NA;NA;Back-und Kochzutaten;7533;bio;;;699;Soul Spice;;;1;-1
+Majoran gerebelt;81.37;1kg;1;NA;NA;Back-und Kochzutaten;7534;bio;;;700;Soul Spice;;;1;-1
+Estragon gerebelt;101.45;1kg;1;NA;NA;Back-und Kochzutaten;7535;bio;;;701;Soul Spice;;;1;-1
+Garam Masala;47.77;1kg;1;NA;NA;Back-und Kochzutaten;7536;bio;;;702;Soul Spice;;;1;-1
+Matcha;130.62;1kg;1;NA;NA;Back-und Kochzutaten;7537;bio;;;703;Soul Spice;;;1;-1
+Safran im Glas;7.08;60ml;1;NA;NA;Back-und Kochzutaten;7538;bio;;;704;Soul Spice;;;;-1
+Peterli getrocknet;32.13;1kg;1;NA;NA;Back-und Kochzutaten;7539;bio;;;705;Soul Spice;;;1;-1
+Vanillezucker im Glas;5.28;120ml;1;NA;NA;Back-und Kochzutaten;7531;bio;;;697;Soul Spice;;;;-1
+Sternanis;77.14;1kg;1;NA;NA;Back-und Kochzutaten;7532;bio;;;698;Soul Spice;;;1;-1
+Glasreiniger Sonett Spray 500ml;3.2;500ml;1;NA;NA;Reinigungsmittel;7503;bio;;;696;Pico/BioP;;;;-1
+Waschmittel Color Sensitiv Sonett 10L;40.42;10L;1;NA;NA;Reinigungsmittel;7499;bio;;;693;Pico/BioP;;;10;-1
+Waschmittel Color Sensitiv Sonett 20L;74.38;20L;1;NA;NA;Reinigungsmittel;7500;bio;;;694;Pico/BioP;;;20;-1
+Waschmittel Pulver Sonett 10L;45.15;10L;1;NA;NA;Reinigungsmittel;7501;bio;;;695;Pico/BioP;;;10;-1
+WC Reiniger Minze+Myrthe Sonett Flasche 750ml;3.54;750ml;1;NA;NA;Reinigungsmittel;7490;bio;;;684;Pico/BioP;;;;-1
+Kalklöser Sonett Flasche 1L;4.55;1L;1;NA;NA;Reinigungsmittel;7491;bio;;;685;Pico/BioP;;;;-1
+Allesreiniger Sonett Flasche 500ml;2.93;500ml;1;NA;NA;Reinigungsmittel;7492;bio;;;686;Pico/BioP;;;;-1
+Handseife Calendula Sonett Pumpspender 300ml;4.68;300ml;1;NA;NA;Reinigungsmittel;7493;bio;;;687;Pico/BioP;;;;-1
+Handseife Calendula Sonett Nachfüllflasche 1L;9.56;1L;1;NA;NA;Reinigungsmittel;7494;bio;;;688;Pico/BioP;;;;-1
+Flächendesinfektion Sonett Spray 500ml;7.98;500ml;1;NA;NA;Reinigungsmittel;7495;bio;;;689;Pico/BioP;;;;-1
+Aceto Balsamico rosso Superiore Flasche 500ml;8.17;500ml;1;NA;NA;Öl und Essig;7496;bio;;;690;Pico/BioP;;;;-1
+Aceto Balsamico bianco Superiore Flasche 500ml;8.17;500ml;1;NA;NA;Öl und Essig;7497;bio;;;691;Pico/BioP;;;;-1
+Waschmittel Color Sensitiv Sonett Flasche 1.5L;7.08;1.5L;1;NA;NA;Reinigungsmittel;7498;bio;;;692;Pico/BioP;;;;-1
+Kaffee Küng Barista 500g;10.72;500g;1;NA;NA;Kaffee und Tee;7483;bio;;;677;Küng;;;;-1
+Kaffee Küng Barista Refill;20.61;1kg;1;NA;NA;Kaffee und Tee;7484;bio, IM DEPOT;;;678;Küng;;;1;-1
+Lupinenkaffee Küng Espresso Roast 200g;5.36;200g;1;NA;NA;Kaffee und Tee;7485;bio;;;679;Küng;;;;-1
+Lupinenkaffee Küng Blonde Roast 200g;5.36;200g;1;NA;NA;Kaffee und Tee;7486;bio;;;680;Küng;;;;-1
+Hand-Spülmittel Held Flasche 450ml;3.16;450ml;1;NA;NA;Reinigungsmittel;7487;bio;;;681;Pico/BioP;;;;-1
+Geschirrspülpulver Held Dose 850g;10.45;850g;1;NA;NA;Reinigungsmittel;7488;bio;;;682;Pico/BioP;;;;-1
+Badreiniger Sonett Sprühflasche 500ml;3.05;500ml;1;NA;NA;Reinigungsmittel;7489;bio;;;683;Pico/BioP;;;;-1
+Silberzwiebeln (NurPuur);2.75;340g;1;NA;NA;Antipasti und Eingelegtes;7382;bio;;;669;Pico/BioP;;;;-1
+Kraut mit Rüebli (Suur);7.03;220g;1;NA;NA;Antipasti und Eingelegtes;7383;bio;;;670;Pico/BioP;;;;-1
+Waschmittel flüssig 30°-95°C Lavendel (Sonett);40.58;10L;1;NA;NA;Reinigungsmittel;7384;bio;;;671;Pico/BioP;;;10;-1
+Handseife Rose (Sonett);80.48;10L;1;NA;NA;Reinigungsmittel;7385;bio;;;672;Pico/BioP;;;;-1
+Frischkäse Doppelrahm;2.12;150g;1;NA;NA;Milchprodukte und Eier;7386;bio;;;673;Pico/BioP;;;;-1
+Fenchel;3.49;500g;1;NA;NA;Gemüse und Früchte;7387;bio;;;674;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Chicorée;5.02;500g;1;NA;NA;Gemüse und Früchte;7388;bio;;;675;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Radiesli Bund;2.59;1Bd;1;NA;NA;Gemüse und Früchte;7375;bio;;;662;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;;-1
+Hafermilch-Pulver;8.09;400g;1;NA;NA;Vegane Alternativen;7376;bio;;;663;Pico/BioP;;;;-1
+Essiggurken (Suur);7.94;345g;1;NA;NA;Antipasti und Eingelegtes;7377;bio;;;664;Pico/BioP;;;;-1
+Sojagranulat gehackt;4.21;200g;1;NA;NA;Vegane Alternativen;7378;bio;;;665;Pico/BioP;;;;-1
+Sojagranulat Brocken;4.21;200g;1;NA;NA;Vegane Alternativen;7379;bio;;;666;Pico/BioP;;;;-1
+Flüssig-Würze;2.58;90g;1;NA;NA;Back-und Kochzutaten;7380;bio;;;667;Pico/BioP;;;;-1
+Bockshornklee;2.82;120g;1;NA;NA;Back-und Kochzutaten;7381;bio;;;668;Pico/BioP;;;;-1
+Spülbürste Fibre (Stiel + Kopf);2.06;1Stk;1;NA;NA;Haushalt;7371;bio;https://food-depot-winti.ch/wp-content/uploads/2025/11/IMG_7723.jpg;;529;Pico/BioP;;;;-1
+Spülbürste Fibre (Ersatzkopf);1.23;1Stk;1;NA;NA;Haushalt;7372;bio;https://food-depot-winti.ch/wp-content/uploads/2025/11/IMG_7724.jpg;;530;Pico/BioP;;;;-1
+Ahornsirup Grad C;10.88;3.75dl;1;NA;NA;Weiteres;7373;bio;;;633;Pico/BioP;;;;-1
+Bionella Nuss-Nougat Creme;5.88;400g;1;NA;NA;Süsses;7374;bio;;;638;Pico/BioP;;;;-1
+Müesli Spezial;10.24;1.5kg;1;NA;NA;Müesli und Flocken;7367;bio, IM DEPOT;;;226;Pico/BioP;;;1.5;-1
+Vollmilch lactosefrei;1.34;0.5L;1;NA;NA;Milchprodukte und Eier;7368;bio;;;378;Pico/BioP;;;;-1
+Waschmittel flüssig 30°-95°C Lavendel (Sonett);74.68;20L;1;NA;NA;Reinigungsmittel;7369;bio;;;396;Pico/BioP;;;;-1
+Ahornsirup Grad A;10.88;3.75dl;1;NA;NA;Weiteres;7370;bio;;;450;Pico/BioP;;;;-1
+Portulak;2.85;100g;1;NA;NA;Gemüse und Früchte;7255;demeter;;;659;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Schwarzwurzel;5.5;500g;1;NA;NA;Gemüse und Früchte;7257;demeter;;;661;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Alpenkräutertee;73.97;1kg;1;NA;NA;Kaffee und Tee;7248;bio;;;546;Pico/BioP;;;1;-1
+Waschstreifen Washo;15.32;1Stk;1;NA;NA;Reinigungsmittel;7249;bio;;;547;Pico/BioP;;;;-1
+Allzweckreiniger-Konzentrat Uni Sapon;51.73;3L;1;NA;NA;Reinigungsmittel;7250;bio, IM DEPOT;;;555;Mahler & co;;;3;-1
+Hibiskusblüten;18.63;1kg;1;NA;NA;Kaffee und Tee;7251;bio;;;655;Pico/BioP;;;1;-1
+Trevisano;3.96;500g;1;NA;NA;Gemüse und Früchte;7253;demeter;;;657;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Tahin 280g;4.36;280g;1;NA;NA;Back-und Kochzutaten;7241;bio, IM DEPOT;;;220;Mahler & co;;;;-1
+Spinat, Demeter;1.69;100g;1;NA;NA;Gemüse und Früchte;7242;Demeter;;;513;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Zwiebeln rot;0.46;100g;1;NA;NA;Gemüse und Früchte;7243;bio;;;514;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Cicorino rosso;3.17;500g;1;NA;NA;Gemüse und Früchte;7244;bio;;;535;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Nüsslisalat (Freiland);6.3;200g;1;NA;NA;Gemüse und Früchte;7245;bio;;;538;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.2;-1
+Süssholz;64.46;1kg;1;NA;NA;Back-und Kochzutaten;7246;bio;;;544;Pico/BioP;;;1;-1
+Lorbeer;41.21;1kg;1;NA;NA;Back-und Kochzutaten;7247;bio, IM DEPOT;;;545;Pico/BioP;;;1;-1
+Kohlrabi, Demeter;2.75;1Stk;1;NA;NA;Gemüse und Früchte;7239;Demeter;;;82;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;;-1
+Rosenkohl, Demeter;1.32;100g;1;NA;NA;Gemüse und Früchte;7240;Demeter;;;356;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Weichspüler Apfelblüte+Mandel Held;5.01;1L;1;NA;NA;Reinigungsmittel;7005;ohne Zert.;;;550;Pico/BioP;;;1;-1
+Yogi Tea Classic;8.62;3Stk;1;NA;NA;Kaffee und Tee;7006;bio;;;561;Pico/BioP;;;;-1
+Yogi Tea Frauen Power;8.62;3Stk;1;NA;NA;Kaffee und Tee;7007;bio;;;559;Pico/BioP;;;;-1
+Yogi Tea Ingwer Zitrone;8.62;3Stk;1;NA;NA;Kaffee und Tee;7008;bio;;;563;Pico/BioP;;;;-1
+Yogi Tea Natürliche Abwehr;8.62;3Stk;1;NA;NA;Kaffee und Tee;7009;bio;;;562;Pico/BioP;;;;-1
+Yogi Tea Rote Beeren Vanille;8.66;3Stk;1;NA;NA;Kaffee und Tee;7010;bio;;;560;Pico/BioP;;;;-1
+Zimt gemahlen (Lebensbaum);6.97;3x50g;1;NA;NA;Back-und Kochzutaten;7011;bio;;;567;Pico/BioP;;;;-1
+Zitronensaft (Beutelsbacher);1.59;200ml;1;NA;NA;Back-und Kochzutaten;7012;bio;;;582;Pico/BioP;;;;-1
+Zwieback Dinkel, Wolkenform;2.97;200g;1;NA;NA;Weiteres;7013;Demeter;;;635;Pico/BioP;;;;-1
+Tofu nature, bio, 200g (Engel);3.59;200g;1;NA;NA;Vegane Alternativen;6996;bio;;;595;Pico/BioP;;;;-1
+Toilettenpapier Blauer Engel, 3-lagig (10 Stk);5.98;10Stk;1;NA;NA;Haushalt;6997;bio;https://food-depot-winti.ch/wp-content/uploads/2025/10/IMG_7721.jpg;;579;Pico/BioP;;;;-1
+Tomme, Schaf, Weichkäse (Le Sapalet);4.61;130g;1;NA;NA;Milchprodukte und Eier;6998;bio;;;618;Pico/BioP;;;;-1
+Tomme, Weichkäse (L'Aubier);3.64;120g;1;NA;NA;Milchprodukte und Eier;6999;Demeter;;;603;Pico/BioP;;;;-1
+Tortilla Wraps Weizen;2.66;240g;1;NA;NA;Weiteres;7001;bio;;;637;Pico/BioP;;;;-1
+Vigneron, Hartkäse (L'Aubier);8.48;260g;1;NA;NA;Milchprodukte und Eier;7002;Demeter;;;619;Pico/BioP;;;;-1
+Waschpulver Color Lavendel+Eukalyptus Held;25.72;3kg;1;NA;NA;Reinigungsmittel;7003;ohne Zert.;;;548;Pico/BioP;;;3;-1
+WC Reiniger Minze+Myrthe Sonett;35.76;10L;1;NA;NA;Reinigungsmittel;7004;Nature Care;;;554;Pico/BioP;;;10;-1
+Reis Sushi;3.95;500g;1;NA;NA;Reis und Mais;6986;bio;;;652;Pico/BioP;;;;-1
+Rosenkohl in Weissweinessig eingelegt (Suur);8.72;255g;1;NA;NA;Antipasti und Eingelegtes;6987;bio;;;585;Pico/BioP;;;;-1
+Saccotini mit Tomaten Mozzarella;5.51;250g;1;NA;NA;Weiteres;6989;bio;;;629;Pico/BioP;;;;-1
+Salatgewürz (Lebensbaum);7.74;3x40g;1;NA;NA;Back-und Kochzutaten;6990;bio;;;569;Pico/BioP;;;;-1
+Schaffrischkäse nature, 4 Stk (Le Sapalet);15.58;4x100g;1;NA;NA;Milchprodukte und Eier;6991;bio;;;616;Pico/BioP;;;;-1
+Schafkäse Hartkäse, Portion (Le Sapalet);8.01;200g;1;NA;NA;Milchprodukte und Eier;6992;bio;;;617;Pico/BioP;;;;-1
+Schwedenmilch Mango, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6993;Demeter;;;620;Pico/BioP;;;;-1
+Raclette geräuchert Scheiben (Chäs & Co);9.28;250g;1;NA;NA;Milchprodukte und Eier;6976;bio;;;606;Pico/BioP;;;;-1
+Raclette Kurkuma Scheiben (Chäs & Co);9.22;250g;1;NA;NA;Milchprodukte und Eier;6977;bio;;;608;Pico/BioP;;;;-1
+Raclette nature 1/4 Laib (Biomilk);46.68;1.75kg;1;NA;NA;Milchprodukte und Eier;6978;bio;;;614;Pico/BioP;;;;-1
+Raclette nature rezent Scheiben (Bachtel);6.93;250g;1;NA;NA;Milchprodukte und Eier;6979;Demeter;;;613;Pico/BioP;;;;-1
+Raclette nature Scheiben (Chäs & Co);9.28;250g;1;NA;NA;Milchprodukte und Eier;6980;bio;;;609;Pico/BioP;;;;-1
+Raclette Pfeffer Scheiben (Chäs & Co);9.22;250g;1;NA;NA;Milchprodukte und Eier;6981;bio;;;610;Pico/BioP;;;;-1
+Raclette Schaf nature Scheiben (Emscha);13.01;300g;1;NA;NA;Milchprodukte und Eier;6982;bio;;;615;Pico/BioP;;;;-1
+Raclette Thymian Scheiben (Chäs & Co);9.22;250g;1;NA;NA;Milchprodukte und Eier;6983;bio;;;612;Pico/BioP;;;;-1
+Raclette Trüffel Scheiben (Chäs & Co);17.86;250g;1;NA;NA;Milchprodukte und Eier;6984;bio;;;611;Pico/BioP;;;;-1
+New Roots alt. zu Ricotta nature;3.24;140g;1;NA;NA;Vegane Alternativen;6966;bio;;;590;Pico/BioP;;;;-1
+New Roots alt. zu Ricotta Thymian-Lavendel;5.94;130g;1;NA;NA;Vegane Alternativen;6967;bio;;;589;Pico/BioP;;;;-1
+Paneer (Züger);3.56;200g;1;NA;NA;Milchprodukte und Eier;6968;bio;;;600;Pico/BioP;;;;-1
+Paprika edelsüss (Lebensbaum);9.13;3*50g;1;NA;NA;Back-und Kochzutaten;6970;bio;;;577;Pico/BioP;;;;-1
+Paprika geräuchert (Lebensbaum);7.8;3x50g;1;NA;NA;Back-und Kochzutaten;6971;bio;;;565;Pico/BioP;;;;-1
+Paprika scharf (Lebensbaum);9.13;3*50g;1;NA;NA;Back-und Kochzutaten;6972;bio;;;578;Pico/BioP;;;;-1
+Pizzateig Dinkel, Kugel;10.61;2*300g;1;NA;NA;Weiteres;6974;bio;;;627;Pico/BioP;;;;-1
+Raclette Chnobli Scheiben (Chäs & Co);9.22;250g;1;NA;NA;Milchprodukte und Eier;6975;bio;;;607;Pico/BioP;;;;-1
+Meerrettich Paste (Erhardt);2.92;125g;1;NA;NA;Back-und Kochzutaten;6956;bio;;;583;Pico/BioP;;;;-1
+Miso Hatcho Soja (Naturkraftwerke);6.1;250g;1;NA;NA;Antipasti und Eingelegtes;6958;bio;;;586;Pico/BioP;;;;-1
+Mozzarella geräuchert (Wildberg);3.95;200g;1;NA;NA;Milchprodukte und Eier;6959;bio;;;604;Pico/BioP;;;;-1
+Müscheli Dinkel (Vanadis);4.72;500g;1;NA;NA;Teigwaren;6960;Demeter;;;650;Pico/BioP;;;;-1
+Muskatnuss gemahlen (Lebensbaum);11.1;3*40g;1;NA;NA;Back-und Kochzutaten;6961;bio;;;576;Pico/BioP;;;;-1
+New Roots alt. zu Joghurt Himbeere;1.39;140g;1;NA;NA;Vegane Alternativen;6962;bio;;;593;Pico/BioP;;;;-1
+New Roots alt. zu Joghurt Kaffee;1.39;140g;1;NA;NA;Vegane Alternativen;6963;bio;;;592;Pico/BioP;;;;-1
+New Roots alt. zu Joghurt nature;2.39;350g;1;NA;NA;Vegane Alternativen;6964;bio;;;591;Pico/BioP;;;;-1
+New Roots alt. zu Joghurt Schokolade;1.39;140g;1;NA;NA;Vegane Alternativen;6965;bio;;;594;Pico/BioP;;;;-1
+Joghurt Zitrone (Biomilk);4.23;4x150g;1;NA;NA;Milchprodukte und Eier;6946;Demeter;;;622;Pico/BioP;;;;-1
+Kastanien-Crème (La Pinca);7.73;350g;1;NA;NA;Weiteres;6947;bio;;;639;Pico/BioP;;;;-1
+Knäckebrot Vollkorn;3;250g;1;NA;NA;Weiteres;6948;Demeter;;;636;Pico/BioP;;;;-1
+Knoblauch granuliert (Lebensbaum);10.56;3x70g;1;NA;NA;Back-und Kochzutaten;6949;bio;;;564;Pico/BioP;;;;-1
+Knuspermüesli Classic;5.61;500g;1;NA;NA;Müesli und Flocken;6950;bio;;;654;Pico/BioP;;;;-1
+Kräuter der Provence (Lebensbaum);7.83;3x30g;1;NA;NA;Back-und Kochzutaten;6951;bio;;;568;Pico/BioP;;;;-1
+Kuchenteig Dinkel 32cm;9.62;2*300g;1;NA;NA;Weiteres;6952;bio;;;626;Pico/BioP;;;;-1
+Lupinenprotein fermentiert CH (Lupi, Yellow Sunshine);2.87;150g;1;NA;NA;Vegane Alternativen;6953;bio;;;588;Pico/BioP;;;;-1
+Makkaroni Dinkel (Vanadis);4.72;500g;1;NA;NA;Teigwaren;6954;Demeter;;;649;Pico/BioP;;;;-1
+Mascarpone (Züger);4.83;250g;1;NA;NA;Milchprodukte und Eier;6955;bio;;;601;Pico/BioP;;;;-1
+Geschirrspültabs Zitrone Ecover;17.97;1.4kg;1;NA;NA;Reinigungsmittel;6937;Ecocert;;;551;Pico/BioP;;;1.4;-1
+Glasreiniger Sonett;36.7;10L;1;NA;NA;Reinigungsmittel;6938;Nature Care;;;553;Pico/BioP;;;10;-1
+Handseife Calendula Sonett;80.29;10L;1;NA;NA;Reinigungsmittel;6939;Nature Cosmetic;;;556;Pico/BioP;;;10;-1
+Hand-Spülmittel Held;90.05;20L;1;NA;NA;Reinigungsmittel;6940;ohne Zert.;;;549;Pico/BioP;;;20;-1
+Haushaltpapier Blauer Engel 3-lagig;1.06;1Stk;1;NA;NA;Haushalt;6941;bio;;;581;Pico/BioP;;;;-1
+Haushaltpapier Blauer Engel 3-lagig (4 Stk);4.16;4Stk;1;NA;NA;Haushalt;6942;bio;https://food-depot-winti.ch/wp-content/uploads/2025/10/IMG_7726.jpg;;580;Pico/BioP;;;;-1
+Hirse Sorghum CH;4.24;500g;1;NA;NA;Reis und Mais;6943;bio;;;653;Pico/BioP;;;;-1
+Hummus Classic (Terra Verde);3.36;180g;1;NA;NA;Weiteres;6944;bio;;;647;Pico/BioP;;;;-1
+Hummus Gewürzzubereitung für Dip (Lebensbaum);6.66;6x10g;1;NA;NA;Back-und Kochzutaten;6945;bio;;;566;Pico/BioP;;;;-1
+Curry mild (Lebensbaum);8.97;3x50g;1;NA;NA;Back-und Kochzutaten;6927;bio;;;572;Pico/BioP;;;;-1
+Curry mittelscharf (Lebensbaum);9.1;3x50g;1;NA;NA;Back-und Kochzutaten;6928;bio;;;573;Pico/BioP;;;;-1
+Curry scharf (Lebensbaum);9.1;3x50g;1;NA;NA;Back-und Kochzutaten;6929;bio;;;574;Pico/BioP;;;;-1
+Danmuji - Rettich mit Kurkuma eingelegt (Suur);7.25;240g;1;NA;NA;Antipasti und Eingelegtes;6930;bio;;;584;Pico/BioP;;;;-1
+Dillspitzen (Lebensbaum);7.8;3*15g;1;NA;NA;Back-und Kochzutaten;6931;bio;;;575;Pico/BioP;;;;-1
+Dörrbohnen CH;11.8;100g;1;NA;NA;Weiteres;6932;bio;;;648;Pico/BioP;;;;-1
+Flächendesinfektion Sonett;103.5;10L;1;NA;NA;Reinigungsmittel;6933;Nature Care;;;557;Pico/BioP;;;10;-1
+Flächendesinfektion Sonett;12.34;1L;1;NA;NA;Reinigungsmittel;6934;Nature Care;;;558;Pico/BioP;;;;-1
+Fondue, Demeter (Bachtel);16.64;600g;1;NA;NA;Milchprodukte und Eier;6935;Demeter;;;598;Pico/BioP;;;;-1
+Geisse-Chäsli CH (Guggisberg);4.65;130g;1;NA;NA;Milchprodukte und Eier;6936;bio;;;599;Pico/BioP;;;;-1
+Bratkäse Provencale (Züger);3.28;2x80g;1;NA;NA;Milchprodukte und Eier;6916;bio;;;597;Pico/BioP;;;;-1
+Butter, Demeter, 200g;6.16;200g;1;NA;NA;Milchprodukte und Eier;6917;Demeter;;;621;Pico/BioP;;;;-1
+Camembert, Weichkäse (Moser);3.53;125g;1;NA;NA;Milchprodukte und Eier;6918;bio;;;602;Pico/BioP;;;;-1
+Confi/Fruchtaufstrich Aprikose (Ekkarthof);5.65;300g;1;NA;NA;Weiteres;6919;bio;;;640;Pico/BioP;;;;-1
+Confi/Fruchtaufstrich Birne-Holunder(Ekkarthof);5.65;300g;1;NA;NA;Weiteres;6920;bio;;;641;Pico/BioP;;;;-1
+Confi/Fruchtaufstrich Brombeere (Ekkarthof);5.65;300g;1;NA;NA;Weiteres;6921;bio;;;642;Pico/BioP;;;;-1
+Confi/Fruchtaufstrich Erdbeere (Ekkarthof);5.65;300g;1;NA;NA;Weiteres;6922;bio;;;643;Pico/BioP;;;;-1
+Confi/Fruchtaufstrich Hagebutte (Ekkarthof);5.65;300g;1;NA;NA;Weiteres;6923;bio;;;644;Pico/BioP;;;;-1
+Confi/Fruchtaufstrich Himbeere (Ekkarthof);5.65;300g;1;NA;NA;Weiteres;6924;bio;;;645;Pico/BioP;;;;-1
+Confi/Fruchtaufstrich Quitten Gelée (Ekkarthof);5.65;300g;1;NA;NA;Weiteres;6925;bio;;;646;Pico/BioP;;;;-1
+Curry indisch Pulver (Lebensbaum);8.97;3x50g;1;NA;NA;Back-und Kochzutaten;6926;bio;;;571;Pico/BioP;;;;-1
+Badreiniger Sonett;34.19;10L;1;NA;NA;Reinigungsmittel;6909;Nature Care;;;552;Pico/BioP;;;10;-1
+Basilikum (Lebensbaum);5.9;3x15g;1;NA;NA;Back-und Kochzutaten;6910;bio;;;570;Pico/BioP;;;;-1
+Bauck Mühle Falafelmischung;2.05;160g;1;NA;NA;Weiteres;6911;bio;;;634;Pico/BioP;;;;-1
+Blätterteig Dinkel, 26 x 42cm;11.92;2x300g;1;NA;NA;Weiteres;6913;bio;;;623;Pico/BioP;;;;-1
+Blätterteig Weizen 26 x 42cm;11.43;2x300g;1;NA;NA;Weiteres;6914;bio;;;624;Pico/BioP;;;;-1
+Bratkäse Barbecue (Züger);3.28;2x80g;1;NA;NA;Milchprodukte und Eier;6915;bio;;;596;Pico/BioP;;;;-1
+Randen Chioggia, Demeter;0.63;100g;1;NA;NA;Gemüse und Früchte;6906;Demeter;;;543;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Randen Golden (gelb), Demeter;0.63;100g;1;NA;NA;Gemüse und Früchte;6907;Demeter;;;542;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Sojajoghurt Vanille, bio, 400g;3.2;400g;1;NA;NA;Vegane Alternativen;6896;bio;;;324;Pico/BioP;;;;-1
+Soja-Paneer, bio CH, 200g;4.71;200g;1;NA;NA;Vegane Alternativen;6897;bio;;;327;Pico/BioP;;;;-1
+Tofu geräuchert, bio CH, 500g (Engel);12.6;500g;1;NA;NA;Vegane Alternativen;6898;bio;;;336;Pico/BioP;;;;-1
+Tofu nature, bio CH, 1kg (Engel);15.49;1kg;1;NA;NA;Vegane Alternativen;6899;bio;;;335;Pico/BioP;;;;-1
+Toilettenpapier Blauer Engel, 3-lagig;0.88;1Stk;1;NA;NA;Haushalt;6900;IM DEPOT;;;123;Pico/BioP;;;;-1
+Tomatenmark Tube;2.04;200g;1;NA;NA;Antipasti und Eingelegtes;6901;bio, IM DEPOT;;;2;Pico/BioP;;;;-1
+Vollrahm, bio, 500ml;5.89;500ml;1;NA;NA;Milchprodukte und Eier;6902;bio;;;186;Pico/BioP;;;;-1
+Wild Foods Rüebli Lachs;7.25;130g;1;NA;NA;Vegane Alternativen;6903;bio;;;426;Pico/BioP;;;;-1
+Geschirrspültabs Washo;12.3;75Tabs;1;NA;NA;Reinigungsmittel;6904;IM DEPOT;;;250;Washo;;;;-1
+Parmigiano gerieben, bio, 1kg;26.93;1kg;1;NA;NA;Milchprodukte und Eier;6885;bio;;;215;Pico/BioP;;;;-1
+Quark halbfett, Demeter CH, 500g;4.96;500g;1;NA;NA;Milchprodukte und Eier;6886;bio;;;204;Pico/BioP;;;;-1
+Quark Vollmilch, Demeter CH, 500g;5.75;500g;1;NA;NA;Milchprodukte und Eier;6887;bio;;;207;Pico/BioP;;;;-1
+Seitan geschnetzeltes, bio, 200g;4.49;200g;1;NA;NA;Vegane Alternativen;6888;bio;;;330;Pico/BioP;;;;-1
+Soja Cuisine, bio;1.2;250ml;1;NA;NA;Vegane Alternativen;6889;bio;;;311;Pico/BioP;;;;-1
+Sojajoghurt Aprikose, bio, 400g;3.2;400g;1;NA;NA;Vegane Alternativen;6890;bio;;;323;Pico/BioP;;;;-1
+Sojajoghurt Banane, bio, 400g;3.2;400g;1;NA;NA;Vegane Alternativen;6891;bio;;;322;Pico/BioP;;;;-1
+Sojajoghurt Erdbeer, bio, 400g;3.2;400g;1;NA;NA;Vegane Alternativen;6892;bio;;;321;Pico/BioP;;;;-1
+Kokosjoghurt Mango, bio, 150g;1.35;150g;1;NA;NA;Vegane Alternativen;6876;bio;;;308;Pico/BioP;;;;-1
+Kokosjoghurt nature, bio, 375g;2.09;375g;1;NA;NA;Vegane Alternativen;6877;bio;;;312;Pico/BioP;;;;-1
+Mayonnaise;4.74;325g;1;NA;NA;Weiteres;6878;bio, IM DEPOT;;;340;Pico/BioP;;;;-1
+Milch past, Demeter Bachtel (GLAS);2.31;1L;1;NA;NA;Milchprodukte und Eier;6879;Demeter;;;424;Pico/BioP;;;;-1
+Milchdrink, Demeter, 1L (Biomilk);2.18;1L;1;NA;NA;Milchprodukte und Eier;6880;bio;;;187;Pico/BioP;;;;-1
+Mozzarella, bio, 200g (Züger);3.1;2x100g;1;NA;NA;Milchprodukte und Eier;6881;bio;;;211;Pico/BioP;;;;-1
+New Roots Fraiche;2.98;180g;1;NA;NA;Vegane Alternativen;6882;bio;;;326;Pico/BioP;;;;-1
+New Roots Garlic Cream Cheese;3.74;140g;1;NA;NA;Vegane Alternativen;6883;bio;;;332;Pico/BioP;;;;-1
+New Roots Soft White;5.94;120g;1;NA;NA;Vegane Alternativen;6884;bio;;;331;Pico/BioP;;;;-1
+Joghurt Brombeer, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6866;bio;;;194;Pico/BioP;;;;-1
+Joghurt Erdbeer, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6867;bio;;;193;Pico/BioP;;;;-1
+Joghurt Heidelbeer, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6868;bio;;;192;Pico/BioP;;;;-1
+Joghurt Himbeer, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6869;bio;;;191;Pico/BioP;;;;-1
+Joghurt Mokka, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6871;bio;;;189;Pico/BioP;;;;-1
+Joghurt nature, Bachtel;2.27;500g;1;NA;NA;Milchprodukte und Eier;6872;bio;;;185;Pico/BioP;;;;-1
+Joghurt Schokolade, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6873;bio;;;188;Pico/BioP;;;;-1
+Joghurt Vanille, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6874;bio;;;196;Pico/BioP;;;;-1
+Kokosjoghurt Heidelbeer, bio, 150g;1.35;250g;1;NA;NA;Vegane Alternativen;6875;bio;;;309;Pico/BioP;;;;-1
+Apfeldicksaft;9.2;500g;1;NA;NA;Back-und Kochzutaten;6856;bio, IM DEPOT;;;26;Biofarm;;;;-1
+Birnel;7.62;500g;1;NA;NA;Back-und Kochzutaten;6857;bio, IM DEPOT;;;427;Biofarm;;;;-1
+Wirz, Demeter;0.72;500g;1;NA;NA;Gemüse und Früchte;6858;Demeter;;;89;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Feta, bio, 150g (Minos);2.94;150g;1;NA;NA;Milchprodukte und Eier;6860;bio;;;200;Pico/BioP;;;;-1
+Flohsamenschalen;70.8;1kg;1;NA;NA;Müesli und Flocken;6861;bio, IM DEPOT;;;218;Pico/BioP;;;1;-1
+Frischkäse Soja, bio, 140g;3.01;140g;1;NA;NA;Vegane Alternativen;6862;bio;;;316;Pico/BioP;;;;-1
+Greyerzer rezent, Demeter, 2kg;52.33;2kg;1;NA;NA;Milchprodukte und Eier;6863;bio;;;217;Pico/BioP;;;;-1
+Halloumi/Cyros, bio, 200g;3.76;200g;1;NA;NA;Milchprodukte und Eier;6864;bio;;;202;Pico/BioP;;;;-1
+Joghurt Aprikose, Demeter CH, 500g;2.74;500g;1;NA;NA;Milchprodukte und Eier;6865;bio;;;195;Pico/BioP;;;;-1
+Roggenkörner;3.67;1kg;1;NA;NA;Mehl und Körner;6771;bio;;;540;Biofarm;;;;-1
+Dinkelkörner;5.34;1kg;1;NA;NA;Mehl und Körner;6772;bio;;;541;Biofarm;;;;-1
+Pastinaken;2.75;500g;1;NA;NA;Gemüse und Früchte;6761;bio;;;85;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Zuckerhut;2.32;500g;1;NA;NA;Gemüse und Früchte;6762;bio;;;343;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Chinakohl;6.29;500g;1;NA;NA;Gemüse und Früchte;6765;bio;;;534;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Ingwer frisch, bio;25.36;;1;;;Gemüse und Früchte;6677;;;bio;531;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Passata di Pomodori;3.04;680g;1;NA;NA;Antipasti und Eingelegtes;6660;bio;;;4;Pico/BioP;;;;-1
+Joghurt nature, Biomilk;2.49;500g;1;NA;NA;Milchprodukte und Eier;6654;bio;;;525;Pico/BioP;;;;-1
+Wattestäbchen Box;2.31;200Stk;1;NA;NA;Haushalt;6655;bio;;;526;Pico/BioP;;;;-1
+Saft Biotta Frühstück;3.28;500ml;1;NA;NA;Getränke und Sirup;6656;bio;;;527;Pico/BioP;;;;-1
+Saft Biotta Mango Mix;3.13;500ml;1;NA;NA;Getränke und Sirup;6657;bio;;;528;Pico/BioP;;;;-1
+Bohnen schwarz im Glas (Nur Puur);2.11;350g;1;NA;NA;Antipasti und Eingelegtes;6651;bio;;;522;Pico/BioP;;;;-1
+Gewürgurken im Glas (Nur Puur);3.61;350g;1;NA;NA;Antipasti und Eingelegtes;6652;bio;;;523;Pico/BioP;;;;-1
+Reibkäse (Züger);2.68;150g;1;NA;NA;Milchprodukte und Eier;6653;bio;;;524;Pico/BioP;;;;-1
+Pelati Glas (Terra Verde);3.84;520g;1;NA;NA;Antipasti und Eingelegtes;6644;bio, IM DEPOT;;;515;Pico/BioP;;;;-1
+Kapern in Essig (Terra Verde);3.25;140g;1;NA;NA;Antipasti und Eingelegtes;6645;bio;;;516;Pico/BioP;;;;-1
+Balsamico Crema (Terra Verde);4.81;150ml;1;NA;NA;Antipasti und Eingelegtes;6646;bio;;;517;Pico/BioP;;;;-1
+Kidney Bohnen im Glas (Nur Puur);2.18;350g;1;NA;NA;Antipasti und Eingelegtes;6647;bio;;;518;Pico/BioP;;;;-1
+Kichererbsen im Glas (Nur Puur);1.96;250g;1;NA;NA;Antipasti und Eingelegtes;6648;bio;;;519;Pico/BioP;;;;-1
+Erbsen im Glas (Nur Puur);2.41;350g;1;NA;NA;Antipasti und Eingelegtes;6649;bio;;;520;Pico/BioP;;;;-1
+Butter unpast. Bachtel 200g;4.65;200g;1;NA;NA;Milchprodukte und Eier;6634;bio;;;511;Pico/BioP;;;;-1
+Rettich Blue Moon, Demeter;3.06;500g;1;NA;NA;Gemüse und Früchte;6631;Demeter;;;512;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Kürbis Green Hokkaido;4.54;1kg;1;NA;NA;Gemüse und Früchte;6548;Demeter;;;357;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Kürbis Butternuss;4.54;1kg;1;NA;NA;Gemüse und Früchte;6549;Demeter;;;509;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Süsskartoffel, Demeter;3.7;500g;1;NA;NA;Gemüse und Früchte;6551;Demeter;;;90;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Zahntabs Mint, Zahnheld;4.95;45g;;;;Naturkosmetik;6546;;;;508;Pico/BioP;;;;-1
+Haselnussaufstrich (Chocotree);10.3;1Stk;1;NA;NA;Süsses;6448;bio, IM DEPOT;;;505;Chocotree;;;;-1
+Casarecce Weizen offen;13;1kg;1;NA;NA;Teigwaren;6449;bio, IM DEPOT;;;280;StadtLandWinti;;;1;-1
+Sultaninen;9.84;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6450;bio, IM DEPOT;;;363;Mahler & co;;;1;-1
+Tofu geräuchert, bio, Engel, 140g;4.54;140g;1;NA;NA;Vegane Alternativen;6451;bio, IM DEPOT;;;318;Pico/BioP;;;;-1
+Haut und Haar Orange Refill;107.79;3L;1;NA;NA;Naturkosmetik;6444;bio, IM DEPOT;;;238;Mahler & co;;;3;-1
+Bratöl Olive;21.01;0.7dl;1;NA;NA;Öl und Essig;6445;bio;;;451;Pico/BioP;;;;-1
+Reis Basmati weiss;37.25;5kg;1;NA;NA;Reis und Mais;6446;bio, IM DEPOT;;;271;Biofarm;;;5;-1
+Reis Langkorn parboiled IT;27.83;5kg;1;NA;NA;Reis und Mais;6447;bio, IM DEPOT;;;411;Pico/BioP;;;5;-1
+Mehl Weizen halbweiss;21.63;5kg;1;NA;NA;Mehl und Körner;6440;Demeter, IM DEPOT;;;433;StadtLandWinti;;;5;-1
+Haferflocken fein;25.36;5kg;1;NA;NA;Müesli und Flocken;6442;bio, IM DEPOT;;;413;Biofarm;;;5;-1
+Lola-Bier;2.11;1Stk;1;NA;NA;Getränke und Sirup;6439;bio;;;506;Hako;;;;-1
+Grapefruits (Gebana, LIEFERUNG FEBRUAR);4.02;1kg;1;NA;NA;Gemüse und Früchte;6435;bio;;;360;Gebana;;;1;-1
+Trauben blau (Muscat bleu);3.17;500g;1;NA;NA;Gemüse und Früchte;6437;bio;;;446;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;0
+Cayenne-Pfeffer;25.7;1kg;1;NA;NA;Back-und Kochzutaten;6431;bio;;;507;Soul Spice;;;1;-1
+Pfeffer schwarz ganz;31.28;1kg;1;NA;NA;Back-und Kochzutaten;6432;bio, IM DEPOT;;;72;Soul Spice;;;1;-1
+Gnocci Nature (mit Ei);3.7;300g;1;NA;NA;Weiteres;6334;bio;;;485;Pico/BioP;;;;-1
+Fruchtschnitte Cranberry-Cashew Rapunzel;1.26;40g;1;NA;NA;Weiteres;6335;bio;;;486;Pico/BioP;;;;-1
+Nussmesan offen;119.63;2.5kg;1;NA;NA;Weiteres;6326;bio;;;449;Chopf Nuss;;;2.5;-1
+Gnocci Nature (ohne Ei);3.91;400g;1;NA;NA;Weiteres;6330;bio;;;452;Pico/BioP;;;;-1
+Salzbrezel;1.88;125g;1;NA;NA;Weiteres;6331;bio, IM DEPOT;;;459;Pico/BioP;;;;-1
+Chips Meersalz Lisa's;3.34;115g;1;NA;NA;Weiteres;6332;bio;;;460;Pico/BioP;;;;-1
+Amaranth Mais-Waffeln;2.18;115g;1;NA;NA;Weiteres;6333;bio;;;461;Pico/BioP;;;;-1
+Seidentofu bio CH, 250g;3.13;250g;1;NA;NA;Vegane Alternativen;6319;bio;;;333;Pico/BioP;;;;-1
+New Roots Streich Meerrettich;3.74;140g;1;NA;NA;Vegane Alternativen;6323;bio;;;457;Pico/BioP;;;;-1
+New Roots Frischkäse Schnittlauch;4.36;115g;1;NA;NA;Vegane Alternativen;6324;bio;;;458;Pico/BioP;;;;-1
+Tofu geräuchert, bio, Taifun;2.82;200g;1;NA;NA;Vegane Alternativen;6325;bio;;;490;Pico/BioP;;;;-1
+Feta-Alternative, bio, 200g;3.75;200g;1;NA;NA;Vegane Alternativen;6312;bio;;;325;Pico/BioP;;;;-1
+Megarine, bio;2.8;250g;1;NA;NA;Vegane Alternativen;6304;bio, IM DEPOT;;;317;Pico/BioP;;;;-1
+Sonnenblumenhack;103.04;2kg;1;NA;NA;Vegane Alternativen;6294;bio, IM DEPOT;;;338;Bieri;;;2;-1
+Hafer-Drink;2.8;1L;12;NA;NA;Vegane Alternativen;6295;bio, IM DEPOT;;;314;Hof Rinderbrunnen;;;;-1
+Soja-Drink;2.32;1L;10;NA;NA;Vegane Alternativen;6296;bio, IM DEPOT;;;313;Pico/BioP;;;;-1
+Haferjoghurt nature, bio, 375g;1.53;375g;1;NA;NA;Vegane Alternativen;6299;bio;;;310;Pico/BioP;;;;-1
+Feigen;20.37;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6286;bio, IM DEPOT;;;300;Mahler & co;;;1;-1
+Cashew nature;23.64;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6287;bio, IM DEPOT;;;302;Mahler & co;;;1;-1
+Mandeln;87.45;5kg;1;NA;NA;Trockenfrüchte und Nüsse;6289;bio, IM DEPOT;;;369;Mahler & co;;;5;-1
+Mangoscheiben;40.43;2kg;1;NA;NA;Trockenfrüchte und Nüsse;6290;bio, IM DEPOT;;;372;Mahler & co;;;2;-1
+Physalis;230.17;10kg;1;NA;NA;Trockenfrüchte und Nüsse;6291;bio, IM DEPOT;;;373;Mahler & co;;;10;-1
+Apfelringli;45.12;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6292;bio;;;498;Mahler & co;;;1;-1
+Datteln Medjool;16.7;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6293;bio, IM DEPOT;;;412;Together to one;;;1;-1
+Pinienkerne;120.26;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6278;bio, IM DEPOT;;;291;Mahler & co;;;1;-1
+Datteln Deglet Nour (entsteint);12.76;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6279;bio, IM DEPOT;;;292;Mahler & co;;;1;-1
+Baumnüsse Bruch Quarter MD;18.38;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6283;bio, IM DEPOT;;;297;Mahler & co;;;1;-1
+Kürbiskerne;18.53;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6284;bio, IM DEPOT;;;298;Mahler & co;;;1;-1
+Cranberries ungesüsst;28.74;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6285;bio, IM DEPOT;;;299;Mahler & co;;;1;-1
+Rauchmandeln;40.95;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6270;bio, IM DEPOT;;;307;Gebana;;;1;-1
+Mango Brooks (Gebana);52.31;2kg;1;NA;NA;Trockenfrüchte und Nüsse;6271;bio;;;397;Gebana;;;2;-1
+Pistazien gesalzen;45.18;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6272;bio;;;419;Gebana;;;1;-1
+Erdnüsse gesalzen;11.88;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6273;bio;;;420;Gebana;;;1;-1
+Bananen getrocknet (Gebana);18.54;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6274;bio;;;398;Gebana;;;;-1
+Sonnenblumenkerne;4.76;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6275;bio, IM DEPOT;;;287;Mahler & co;;;1;-1
+Tomaten sonnengetrocknet;11.76;500g;1;NA;NA;Trockenfrüchte und Nüsse;6277;bio, IM DEPOT;;;290;Mahler & co;;;0.5;-1
+Nudeln Dinkel Vollkorn (4mm);7.26;400g;1;NA;NA;Teigwaren;6262;bio;;;380;Pico/BioP;;;;-1
+Hörnli Vollkorn (Vorbestellung);5.67;500g;1;NA;NA;Teigwaren;6263;bio;;;382;Pico/BioP;;;;-1
+Spaghetti Emmer Girolomoni;3.67;500g;1;NA;NA;Teigwaren;6264;bio;;;487;Pico/BioP;;;;-1
+Fusilli aus Buchweizen;2.71;250g;1;NA;NA;Teigwaren;6265;bio;;;488;Pico/BioP;;;;-1
+Cashew gesalzen;32.5;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6267;bio, IM DEPOT;;;304;Gebana;;;1;-1
+Cashew mit Chili;34.87;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6268;bio, IM DEPOT;;;305;Gebana;;;1;-1
+Mandeln mit Salz;38.84;1kg;1;NA;NA;Trockenfrüchte und Nüsse;6269;bio, IM DEPOT;;;306;Gebana;;;1;-1
+Balleros Nussvariation/Haselnüsse;43.33;1kg;1;NA;NA;Süsses;6253;bio;;;278;Zotter;;;1;-1
+Lasagneblätter;8.72;1kg;1;NA;NA;Teigwaren;6254;bio, IM DEPOT;;;279;Pico/BioP;;;1;-1
+Penne VK;23.78;5kg;1;NA;NA;Teigwaren;6255;bio, IM DEPOT;;;281;Pico/BioP;;;5;-1
+Nudeln (Linguine) hell;23.78;5kg;1;NA;NA;Teigwaren;6256;bio;;;282;Pico/BioP;;;5;-1
+Fusilli hell;23.78;5kg;1;NA;NA;Teigwaren;6257;bio;;;283;Pico/BioP;;;5;-1
+Penne hell;23.78;5kg;1;NA;NA;Teigwaren;6259;bio, IM DEPOT;;;285;Pico/BioP;;;5;-1
+Spaghetti hell;23.78;5kg;1;NA;NA;Teigwaren;6260;bio, IM DEPOT;;;286;Pico/BioP;;;5;-1
+Gummibärli;11.31;1.25kg;1;NA;NA;Süsses;6247;bio;;;274;Ökovital;;;1.25;-1
+Beerenmix sauer;23.25;2.5kg;1;NA;NA;Süsses;6248;bio;;;275;Ökovital;;;2.5;-1
+Vine Gums;23.25;2.5kg;1;NA;NA;Süsses;6249;bio;;;276;Ökovital;;;2.5;-1
+Zältli;17;1kg;1;NA;NA;Süsses;6250;bio;;;428;Pico/BioP;;;1;-1
+Brownies;42.27;1kg;1;NA;NA;Süsses;6251;bio;;;482;Rauke;;;1;-1
+Balleros gebrannte Mandeln;43.33;1kg;1;NA;NA;Süsses;6252;bio;;;277;Zotter;;;1;-1
+Zitronensäure;33.82;1.5kg;1;NA;NA;Reinigungsmittel;6237;bio;;;384;Waschbär;;;1.5;-1
+Maisgriess Bramata;26.95;5kg;1;NA;NA;Reis und Mais;6239;bio, IM DEPOT;;;262;Biofarm;;;5;-1
+Maisgriess mittel;26.95;5kg;1;NA;NA;Reis und Mais;6240;bio, IM DEPOT;;;263;Biofarm;;;5;-1
+Langkornreis VK;28.16;5kg;1;NA;NA;Reis und Mais;6241;bio, IM DEPOT;;;264;Biofarm;;;5;-1
+Risotto;31.33;5kg;1;NA;NA;Reis und Mais;6242;bio, IM DEPOT;;;265;Biofarm;;;5;-1
+Reis Basmati VK;32.5;5kg;1;NA;NA;Reis und Mais;6243;bio, IM DEPOT;;;266;Biofarm;;;5;-1
+Waschmittel Color Sonett;63.41;10L;1;NA;NA;Reinigungsmittel;6228;bio;;;254;Mahler & co;;;10;-1
+Natron;34.81;12kg;1;NA;NA;Reinigungsmittel;6229;IM DEPOT;;;252;Mahler & co;;;12;-1
+Geschirrspülkonz. Refill;78.28;10L;1;NA;NA;Reinigungsmittel;6230;IM DEPOT;;;255;Mahler & co;;;10;-1
+Sauerstoffbleiche Refill;85.28;12kg;1;NA;NA;Reinigungsmittel;6231;IM DEPOT;;;256;Mahler & co;;;12;-1
+Waschkonz. Refill;142.14;10L;1;NA;NA;Reinigungsmittel;6232;IM DEPOT;;;259;Mahler & co;;;10;-1
+Kalklöser Refill;154.24;10kg;1;NA;NA;Reinigungsmittel;6233;IM DEPOT;;;260;Mahler & co;;;10;-1
+Putzstein Nachfüller;11.23;250g;1;NA;NA;Reinigungsmittel;6234;bio;;;249;Mahler & co;;;;-1
+Putzstein;12.98;250g;1;NA;NA;Reinigungsmittel;6235;bio;;;251;Mahler & co;;;;-1
+Rapsöl kaltgepresst;68.16;5L;1;NA;NA;Öl und Essig;6219;bio, IM DEPOT;;;246;Biofarm;;;5;-1
+Olivenöl Italien;18.54;1L;1;NA;NA;Öl und Essig;6220;bio, IM DEPOT;;;241;Fabi Sizilien;;;1;-1
+Aceto Balsamico rosso Superiore;69.22;5L;1;NA;NA;Öl und Essig;6221;bio, IM DEPOT;;;247;Pico/BioP;;;5;-1
+Aceto Balsamico bianco Superiore;71.28;5L;1;NA;NA;Öl und Essig;6222;bio, IM DEPOT;;;248;Pico/BioP;;;5;-1
+Olivenöl Griechenland;26.42;1L;1;NA;NA;Öl und Essig;6224;bio;;;408;Teikei;;;1;-1
+Putzessig;43.75;10L;1;NA;NA;Reinigungsmittel;6225;IM DEPOT;;;415;Flühler;;;10;-1
+Geschirrspülpulver Held;38.25;3kg;1;NA;NA;Reinigungsmittel;6227;IM DEPOT;;;253;Mahler & co;;;3;-1
+Soeder Shampoo Refill;196.27;5L;1;NA;NA;Naturkosmetik;6213;bio;;;237;Soeder;;;5;-1
+Soeder Lotion Refill;324.59;5L;1;NA;NA;Naturkosmetik;6214;bio;;;239;Soeder;;;5;-1
+Apfelessig;35.67;10L;1;NA;NA;Öl und Essig;6215;bio, IM DEPOT;;;242;Biofarm;;;10;-1
+Bratöl;35.67;3L;1;NA;NA;Öl und Essig;6216;bio, IM DEPOT;;;243;Biofarm;;;3;-1
+Weissweinessig;43.75;12L;1;NA;NA;Öl und Essig;6217;bio, IM DEPOT;;;244;Biofarm;;;12;-1
+Sonnenblumenöl kaltgepresst;59.05;5L;1;NA;NA;Öl und Essig;6218;bio, IM DEPOT;;;245;Biofarm;;;5;-1
+Chia Samen;68.69;5kg;1;NA;NA;Müesli und Flocken;6205;bio, IM DEPOT;;;219;Manifaktur/Swipala;;;5;-1
+Cornflakes nature;85.84;7.5kg;1;NA;NA;Müesli und Flocken;6208;bio, IM DEPOT;;;228;Pico/BioP;;;7.5;-1
+Zahnseide im Glas;2.94;1Stk;1;NA;NA;Naturkosmetik;6209;bio;;;503;BioP;;;;-1
+Zahnseide Refill (2 Spulen);5.29;1Stk;1;NA;NA;Naturkosmetik;6210;bio;;;504;BioP;;;;-1
+Soeder Seife Refill;181.16;5L;1;NA;NA;Naturkosmetik;6212;bio;;;236;Soeder;;;5;-1
+Haferflocken grob;24.99;5kg;1;NA;NA;Müesli und Flocken;6197;bio, IM DEPOT;;;221;Biofarm;;;5;-1
+Dinkelflocken;30.91;5kg;1;NA;NA;Müesli und Flocken;6198;bio, IM DEPOT;;;223;Biofarm;;;5;-1
+Leinsamen;47.98;5kg;1;NA;NA;Müesli und Flocken;6199;bio, IM DEPOT;;;224;Biofarm;;;5;-1
+Knuspermüesli Choco Amaranth;65.78;5kg;1;NA;NA;Müesli und Flocken;6201;bio, IM DEPOT;;;227;Biofarm;;;5;-1
+Fünf Korn-Flocken;27.35;5kg;1;NA;NA;Müesli und Flocken;6203;bio, IM DEPOT;;;231;Biofarm;;;5;-1
+Mozzarella, bio, 100g;1.64;100g;1;NA;NA;Milchprodukte und Eier;6187;bio;;;416;Pico/BioP;;;;-1
+Milch UHT, bio;2.25;1L;1;NA;NA;Milchprodukte und Eier;6189;bio;;;425;Pico/BioP;;;;-1
+Gorgonzola;5.23;200g;1;NA;NA;Milchprodukte und Eier;6190;bio;;;453;Pico/BioP;;;;-1
+Sbrinz;6.7;200g;1;NA;NA;Milchprodukte und Eier;6192;bio;;;489;Pico/BioP;;;;-1
+Quark Sanddorn, Bachtel;1.44;125g;1;NA;NA;Milchprodukte und Eier;6193;bio;;;491;Pico/BioP;;;;-1
+Quark Limette, Bachtel;1.44;125g;1;NA;NA;Milchprodukte und Eier;6194;bio;;;492;Pico/BioP;;;;-1
+Quark Vanille, Bachtel;1.44;125g;1;NA;NA;Milchprodukte und Eier;6195;bio;;;493;Pico/BioP;;;;-1
+Quark Mango, Bachtel;1.44;125g;1;NA;NA;Milchprodukte und Eier;6196;bio;;;494;Pico/BioP;;;;-1
+Butter, bio CH, 200g;4.8;200g;1;NA;NA;Milchprodukte und Eier;6177;bio;;;206;Pico/BioP;;;;-1
+Greyerzer rezent, bio, 200g;6.13;200g;1;NA;NA;Milchprodukte und Eier;6179;bio;;;208;Pico/BioP;;;;-1
+Butter, bio CH, 500g;11.71;500g;1;NA;NA;Milchprodukte und Eier;6181;bio;;;210;Pico/BioP;;;;-1
+Sbrinz gerieben, bio, 1kg;31.7;1kg;1;NA;NA;Milchprodukte und Eier;6184;bio;;;216;Pico/BioP;;;;-1
+Frischkäse Kräuter, Demeter, 150g;3.12;150g;1;NA;NA;Milchprodukte und Eier;6168;bio;;;197;Pico/BioP;;;;-1
+Sauerrahm, Demeter CH, 180g;3.1;180g;1;NA;NA;Milchprodukte und Eier;6169;bio;;;198;Pico/BioP;;;;-1
+Vollrahm, Demeter CH, 180g;3.38;180g;1;NA;NA;Milchprodukte und Eier;6170;bio;;;199;Pico/BioP;;;;-1
+Ricotta, bio, 250g;3.86;250g;1;NA;NA;Milchprodukte und Eier;6172;bio;;;201;Pico/BioP;;;;-1
+Mozzarella geschnitten, bio, 300g;4.98;300g;1;NA;NA;Milchprodukte und Eier;6174;bio;;;203;Pico/BioP;;;;-1
+Tilsiter, bio, 200g;5.34;200g;1;NA;NA;Milchprodukte und Eier;6176;bio;;;205;Pico/BioP;;;;-1
+Bergkäse rezent Lumbreiner;21.32;1kg;1;NA;NA;Milchprodukte und Eier;6150;bio;;;213;Natürlich Schwarz;;;1;-1
+Eier, bio CH;0.89;1Stk;1;NA;NA;Milchprodukte und Eier;6151;bio, IM DEPOT;;;180;Pico/BioP;;;;-1
+Saurer Halbrahm, bio, 150g;1.8;150g;1;NA;NA;Milchprodukte und Eier;6152;bio;;;181;Pico/BioP;;;;-1
+Hüttenkäse, bio, 200g;1.75;200g;1;NA;NA;Milchprodukte und Eier;6153;bio;;;182;Pico/BioP;;;;-1
+Milch past. bio, 1L Biomilk;2;1L;1;NA;NA;Milchprodukte und Eier;6154;bio;;;183;Pico/BioP;;;;-1
+Rohmilch, demeter, 1L;2.32;1L;1;NA;NA;Milchprodukte und Eier;6155;bio;;;184;Pico/BioP;;;;-1
+Dinkelkörner;25.24;5kg;1;NA;NA;Mehl und Körner;6140;Demeter, IM DEPOT;;;163;StadtLandWinti;;;5;-1
+Mehl Dinkel halbweiss;27.3;5kg;1;NA;NA;Mehl und Körner;6141;Demeter, IM DEPOT;;;165;StadtLandWinti;;;5;-1
+Emmerkörner;6.59;1kg;1;NA;NA;Mehl und Körner;6146;Demeter;;;153;StadtLandWinti;;;;-1
+Einkornkörner;7;1kg;1;NA;NA;Mehl und Körner;6147;Demeter;;;154;StadtLandWinti;;;;-1
+Haferkörner ungedarrt;25.24;5kg;1;NA;NA;Mehl und Körner;6148;Demeter;;;497;StadtLandWinti;;;;-1
+Bergkäse mild Lumbreiner;20.81;1kg;1;NA;NA;Milchprodukte und Eier;6149;bio;;;212;Natürlich Schwarz;;;1;-1
+Mehl Weizen weiss;21.63;5kg;1;NA;NA;Mehl und Körner;6131;bio, IM DEPOT;;;407;Biofarm;;;5;-1
+Gerstenkörner;3.1;500g;1;NA;NA;Mehl und Körner;6132;bio;;;157;Biofarm;;;;-1
+Rollgerste;26.42;5kg;1;NA;NA;Mehl und Körner;6133;bio, IM DEPOT;;;417;Gran Alpin;;;5;-1
+Pizzamehl;5.21;1kg;1;NA;NA;Mehl und Körner;6134;bio;;;374;Mahler & co;;;1;-1
+Weizenkörner;17;5kg;1;NA;NA;Mehl und Körner;6135;Demeter, IM DEPOT;;;155;StadtLandWinti;;;5;-1
+Roggenkörner;17;5kg;1;NA;NA;Mehl und Körner;6136;Demeter, IM DEPOT;;;156;StadtLandWinti;;;5;-1
+Mehl Weizen ruch;21.63;5kg;1;NA;NA;Mehl und Körner;6138;Demeter, IM DEPOT;;;160;StadtLandWinti;;;5;-1
+Kaffee Koffeinfrei;31.18;1kg;1;NA;NA;Kaffee und Tee;6120;bio, IM DEPOT;;;140;Onesto;;;1;-1
+Abendtee/Winterwärme;132.1;1kg;1;NA;NA;Kaffee und Tee;6121;bio;;;462;Pico/BioP;;;1;-1
+Griechischer Bergtee;51.78;1kg;1;NA;NA;Kaffee und Tee;6122;bio;;;473;Pico/BioP;;;1;-1
+Grüntee Gunpowder;25.89;1kg;1;NA;NA;Kaffee und Tee;6123;bio, IM DEPOT;;;474;Pico/BioP;;;1;-1
+Kamillenblüten;41.21;1kg;1;NA;NA;Kaffee und Tee;6124;bio, IM DEPOT;;;475;Pico/BioP;;;1;-1
+Rooibos;30.65;1kg;1;NA;NA;Kaffee und Tee;6125;bio, IM DEPOT;;;476;Pico/BioP;;;1;-1
+Schwarztee Ceylon;30.65;1kg;1;NA;NA;Kaffee und Tee;6126;bio, IM DEPOT;;;477;Pico/BioP;;;1;-1
+Verveinetee;47.56;1kg;1;NA;NA;Kaffee und Tee;6127;bio, IM DEPOT;;;478;Pico/BioP;;;1;-1
+Zopfmehl;25.36;5kg;1;NA;NA;Mehl und Körner;6128;bio, IM DEPOT;;;162;Biofarm;;;5;-1
+Haferkörner gedarrt;25.24;5kg;1;NA;NA;Mehl und Körner;6129;bio, IM DEPOT;;;164;Biofarm;;;5;-1
+Grünkernkörner;45.58;5kg;1;NA;NA;Mehl und Körner;6130;bio, IM DEPOT;;;168;Biofarm;;;5;-1
+Kichererbsen;39.24;5kg;1;NA;NA;Hülsenfrüchte;6110;bio, IM DEPOT;;;131;Biofarm;;;5;-1
+Linsen schwarz Beluga;41.21;5kg;1;NA;NA;Hülsenfrüchte;6111;bio, IM DEPOT;;;132;Biofarm;;;5;-1
+Bohnen rot Kidney;18.31;2.5kg;1;NA;NA;Hülsenfrüchte;6113;bio;;;129;Pico/BioP;;;2.5;-1
+Bohnen Borlotti;47.03;5kg;1;NA;NA;Hülsenfrüchte;6114;bio, IM DEPOT;;;133;Pico/BioP;;;5;-1
+Bohnen schwarz IT;5.67;500g;1;NA;NA;Hülsenfrüchte;6115;bio;;;127;Pico/BioP;;;;-1
+Linsen grün CH;63.35;5kg;1;NA;NA;Hülsenfrüchte;6116;bio, IM DEPOT;;;134;StadtLandWinti;;;5;-1
+Kaffee Atinkana hell;30.65;1kg;1;NA;NA;Kaffee und Tee;6117;bio, IM DEPOT;;;138;Atinkana;;;1;-1
+Kaffee Atinkana dunkel;30.65;1kg;2;NA;NA;Kaffee und Tee;6118;bio, IM DEPOT;;;139;Atinkana;;;1;-1
+Kaffee Kapitäns Mischung;28;1kg;1;NA;NA;Kaffee und Tee;6119;bio, IM DEPOT;;;137;Onesto;;;1;-1
+Mohn;15.16;1kg;1;NA;NA;Getreide und Ölsaat;6101;bio, IM DEPOT;;;109;Pico/BioP;;;1;-1
+Gebührensack 35L;17.35;1Stk;1;NA;NA;Haushalt;6102;IM DEPOT;https://food-depot-winti.ch/wp-content/uploads/2025/09/IMG_7730.jpeg;;126;fo-security;;;;-1
+Gebührensack 17L;8.68;1Stk;1;NA;NA;Haushalt;6103;bio, IM DEPOT;https://food-depot-winti.ch/wp-content/uploads/2025/09/IMG_7729.jpeg;;405;fo-security;;;;-1
+Gebührensack 60L;34.7;1Stk;1;NA;NA;Haushalt;6104;bio, IM DEPOT;https://food-depot-winti.ch/wp-content/uploads/2025/09/IMG_7732.jpeg;;406;fo-security;;;;-1
+Zahnbürste Kids;1.59;1Stk;1;NA;NA;Haushalt;6105;bio;https://food-depot-winti.ch/wp-content/uploads/2025/09/IMG_7719.jpg;;418;Liebwerk;;;;-1
+Spülschwamm 2er Pack Sonett;4.05;2Stk;1;NA;NA;Haushalt;6106;bio, IM DEPOT;https://food-depot-winti.ch/wp-content/uploads/2025/09/IMG_7722.jpg;;125;Mahler & co;;;;-1
+Backpapier (If you Care);4.68;1Stk;1;NA;NA;Haushalt;6107;bio, IM DEPOT;https://food-depot-winti.ch/wp-content/uploads/2025/09/IMG_7728.jpg;;395;Pico/BioP;;;;-1
+Reosalz;1.06;1kg;1;NA;NA;Haushalt;6108;IM DEPOT;https://food-depot-winti.ch/wp-content/uploads/2025/09/IMG_7725.jpg;;124;Top CC;;;1;-1
+Hanfsamen CH;4.49;1kg;1;NA;NA;Getreide und Ölsaat;6093;bio, IM DEPOT;;;110;Biofarm;;;1;-1
+Couscous;34.24;5kg;1;NA;NA;Getreide und Ölsaat;6095;bio, IM DEPOT;;;114;Biofarm;;;5;-1
+Goldhirse;38.04;5kg;1;NA;NA;Getreide und Ölsaat;6096;bio, IM DEPOT;;;115;Biofarm;;;5;-1
+Sesam;69.36;5kg;1;NA;NA;Getreide und Ölsaat;6097;bio, IM DEPOT;;;118;Biofarm;;;5;-1
+Buchweizen;34.87;5kg;1;NA;NA;Getreide und Ölsaat;6098;bio, IM DEPOT;;;119;Biofarm;;;5;-1
+Couscous VK;32.18;20kg;1;NA;NA;Getreide und Ölsaat;6099;bio, IM DEPOT;;;404;Mahler & co;;;20;-1
+Quinoa weiss;61.29;5kg;1;NA;NA;Getreide und Ölsaat;6100;bio, IM DEPOT;;;108;Pico/BioP;;;5;-1
+Bier Einsiedler Dinkel Bio 33cl;1.74;1Stk;20;NA;NA;Getränke und Sirup;6086;bio;;;102;Hako;;;;0
+Vivi Kola;1.59;1Stk;1;NA;NA;Getränke und Sirup;6089;bio, IM DEPOT;;;495;Hako;;;;-1
+Vivi Mate;1.96;1Stk;1;NA;NA;Getränke und Sirup;6090;bio, IM DEPOT;;;496;Hako;;;;-1
+Orangensaft;4.89;7dl;1;NA;NA;Getränke und Sirup;6091;Demeter, IM DEPOT;;;105;Pico/BioP;;;;-1
+Süssmost;13.39;5L;1;NA;NA;Getränke und Sirup;6092;Demeter, IM DEPOT;;;106;StadtLandWinti;;;5;-1
+Peterli Bund;2.64;1Stk;1;NA;NA;Gemüse und Früchte;6073;bio;;;442;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;;-1
+Thymian Bund;2.64;1Stk;1;NA;NA;Gemüse und Früchte;6074;bio;;;443;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;;-1
+Knollensellerie, Demeter;0.59;100g;1;NA;NA;Gemüse und Früchte;6061;Demeter;;;345;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Federkohl, Demeter;0.95;100g;1;NA;NA;Gemüse und Früchte;6062;Demeter;;;346;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Kartoffeln mehlig, Demeter;3.8;1kg;1;NA;NA;Gemüse und Früchte;6063;Demeter;;;347;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Salat, Demeter;2.01;1Stk;1;NA;NA;Gemüse und Früchte;6064;Demeter;;;81;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;;-1
+Zuckermais past. + vakummiert;2.85;1Stk;1;NA;NA;Gemüse und Früchte;6066;Demeter;;;344;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;;-1
+Zitronen;0.74;100g;1;NA;NA;Gemüse und Früchte;6054;bio;;;438;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Birnen;5.39;1kg;1;NA;NA;Gemüse und Früchte;6058;bio, IM DEPOT;;;456;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Kürbis Knirps;4.54;1kg;1;NA;NA;Gemüse und Früchte;6059;Demeter;;;479;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Lauch, Demeter;0.63;100g;1;NA;NA;Gemüse und Früchte;6041;Demeter;;;348;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Buschbohnen, Demeter (saisonal);0.85;100g;1;NA;NA;Gemüse und Früchte;6043;Demeter;;;352;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Zucchetti, Demeter (saisonal);0.45;100g;1;NA;NA;Gemüse und Früchte;6045;Demeter;;;355;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Kabis rot, Demeter;3.17;500g;1;NA;NA;Gemüse und Früchte;6046;Demeter;;;388;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Tomaten mix (LIEFERUNG MITTWOCH ABEND);3.59;500g;1;NA;NA;Gemüse und Früchte;6049;bio;;;414;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Kabis weiss, Demeter;2.75;500g;1;NA;NA;Gemüse und Früchte;6032;Demeter;;;84;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.5;-1
+Zwiebeln gelb, bio;0.53;100g;1;NA;NA;Gemüse und Früchte;6034;Demeter, IM DEPOT;;;88;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Rüebli, Demeter;3.91;1kg;1;NA;NA;Gemüse und Früchte;6036;Demeter, IM DEPOT;;;92;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Kartoffeln fest, Demeter;3.38;1kg;1;NA;NA;Gemüse und Früchte;6037;Demeter, IM DEPOT;;;93;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Äpfel, bio;4.2;1kg;1;NA;NA;Gemüse und Früchte;6038;bio, IM DEPOT;;;94;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;1;-1
+Champignons braun;1.53;100g;1;NA;NA;Gemüse und Früchte;6039;bio;;;96;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Kräuterseitlinge;3.17;100g;1;NA;NA;Gemüse und Früchte;6040;Demeter;;;97;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Dinkelzwirbel Brot;4.6;1Stk;1;NA;NA;Brot;6023;bio;;;430;Korn.Haus/Simon Crescente;;;;-1
+Knusper Brot;4.9;1Stk;1;NA;NA;Brot;6024;bio;;;431;Korn.Haus/Simon Crescente;;;;-1
+Simon's Sauerteigbrot (LIEFERUNG MITTWOCH ABEND);7.19;700g;1;NA;NA;Brot;6025;bio;;;432;Korn.Haus/Simon Crescente;;;;-1
+Knoblauch, bio;1.06;100g;1;NA;NA;Gemüse und Früchte;6030;Demeter, IM DEPOT;;;80;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Randen, Demeter;0.42;100g;1;NA;NA;Gemüse und Früchte;6031;Demeter;;;83;Gut Rheinau/Gmüesabo/Pico/BioP/Räss;;;0.1;-1
+Kardamom ganz;58.12;1kg;1;NA;NA;Back-und Kochzutaten;6019;bio, IM DEPOT;;;73;Soul Spice;;;1;-1
+Pfeffer grün ganz;41.11;1kg;1;NA;NA;Back-und Kochzutaten;6020;bio;;;499;Soul Spice;;;1;-1
+Jurasalz;27.48;25kg;1;NA;NA;Back-und Kochzutaten;6021;bio;;;46;Top CC;;;25;-1
+St Galler halbweiss Brot;3.5;1Stk;1;NA;NA;Brot;6022;bio;;;429;Korn.Haus/Simon Crescente;;;;-1
+Chai;44.17;1kg;1;NA;NA;Back-und Kochzutaten;6015;bio;;;64;Soul Spice;;;1;-1
+Muskatnuss ganz;44.49;1kg;1;NA;NA;Back-und Kochzutaten;6016;bio, IM DEPOT;;;65;Soul Spice;;;1;-1
+Zimtstangen Ceylon;58.02;1kg;1;NA;NA;Back-und Kochzutaten;6017;bio, IM DEPOT;;;66;Soul Spice;;;1;-1
+Thymian gerebelt;33.5;1kg;1;NA;NA;Back-und Kochzutaten;6007;bio, IM DEPOT;;;53;Soul Spice;;;1;-1
+Spicy Bombay - Curry rot;35.61;1kg;1;NA;NA;Back-und Kochzutaten;6008;bio, IM DEPOT;;;54;Soul Spice;;;1;-1
+Soul Salad - Salatgewürz;35.82;1kg;1;NA;NA;Back-und Kochzutaten;6009;bio, IM DEPOT;;;55;Soul Spice;;;1;-1
+Goldene Milch - Kurkuma Latte;36.78;1kg;1;NA;NA;Back-und Kochzutaten;6010;bio, IM DEPOT;;;56;Soul Spice;;;1;-1
+Pasta und Pizzagewürz;37.52;1kg;1;NA;NA;Back-und Kochzutaten;6011;bio, IM DEPOT;;;58;Soul Spice;;;1;-1
+Zimt Ceylon gemahlen;39.63;1kg;1;NA;NA;Back-und Kochzutaten;6012;bio, IM DEPOT;;;60;Soul Spice;;;1;-1
+Pfeffer weiss ganz;41.11;1kg;1;NA;NA;Back-und Kochzutaten;6013;bio;;;62;Soul Spice;;;1;-1
+Chili Birdseye rot geschrotet;42.8;1kg;1;NA;NA;Back-und Kochzutaten;6014;bio;;;63;Soul Spice;;;1;-1
+Paprika rosenscharf;24.94;1kg;1;NA;NA;Back-und Kochzutaten;5997;bio, IM DEPOT;;;42;Soul Spice;;;1;-1
+Kreuzkümmel gemahlen;25.36;1kg;1;NA;NA;Back-und Kochzutaten;5998;bio, IM DEPOT;;;43;Soul Spice;;;1;-1
+BBQ Veggie California;26.95;1kg;1;NA;NA;Back-und Kochzutaten;5999;bio, IM DEPOT;;;44;Soul Spice;;;1;-1
+Paprika geräuchert;26.95;1kg;1;NA;NA;Back-und Kochzutaten;6000;bio, IM DEPOT;;;45;Soul Spice;;;1;-1
+Oregano gerebelt;27.79;1kg;1;NA;NA;Back-und Kochzutaten;6001;bio, IM DEPOT;;;47;Soul Spice;;;1;-1
+Paprika mild, edelsüss;27.9;1kg;1;NA;NA;Back-und Kochzutaten;6002;bio, IM DEPOT;;;48;Soul Spice;;;1;-1
+Café de Paris;28.32;1kg;1;NA;NA;Back-und Kochzutaten;6003;bio;;;49;Soul Spice;;;1;-1
+BBQ Smoked Alabama;30.96;1kg;1;NA;NA;Back-und Kochzutaten;6004;bio, IM DEPOT;;;50;Soul Spice;;;1;-1
+Knoblauchstückchen;32.34;1kg;1;NA;NA;Back-und Kochzutaten;6005;bio, IM DEPOT;;;51;Soul Spice;;;1;-1
+Italienische Kräuter;33.29;1kg;1;NA;NA;Back-und Kochzutaten;6006;bio, IM DEPOT;;;52;Soul Spice;;;1;-1
+Vanillestange;0.85;1Stk;1;NA;NA;Back-und Kochzutaten;5987;bio, IM DEPOT;;;455;Pico/BioP;;;;-1
+Senfkörner gelb ganz;10.15;1kg;1;NA;NA;Back-und Kochzutaten;5988;bio, IM DEPOT;;;27;Soul Spice;;;1;-1
+Koriander ganz;11.31;1kg;1;NA;NA;Back-und Kochzutaten;5989;bio, IM DEPOT;;;28;Soul Spice;;;1;-1
+Fenchel ganz;12.68;1kg;1;NA;NA;Back-und Kochzutaten;5990;bio, IM DEPOT;;;29;Soul Spice;;;1;-1
+Kurkuma gemahlen;14.79;1kg;1;NA;NA;Back-und Kochzutaten;5991;bio, IM DEPOT;;;30;Soul Spice;;;1;-1
+Ingwer gemahlen;15.96;1kg;1;NA;NA;Back-und Kochzutaten;5992;bio, IM DEPOT;;;31;Soul Spice;;;1;-1
+Kräutersalz Méditerranée;16.7;1kg;1;NA;NA;Back-und Kochzutaten;5993;bio, IM DEPOT;;;32;Soul Spice;;;1;-1
+Gemüsebrühe/ Bouillon mit Kurkuma;22.3;1kg;1;NA;NA;Back-und Kochzutaten;5994;bio;;;38;Soul Spice;;;1;-1
+Schwarzkümmel ganz;22.93;1kg;1;NA;NA;Back-und Kochzutaten;5995;bio;;;39;Soul Spice;;;1;-1
+Kreuzkümmel ganz;23.57;1kg;1;NA;NA;Back-und Kochzutaten;5996;bio, IM DEPOT;;;41;Soul Spice;;;1;-1
+Tamari Sojasauce glutenfrei;21.56;1L;1;NA;NA;Back-und Kochzutaten;5978;bio, IM DEPOT;;;37;Pico/BioP;;;1;-1
+Backpulver;37.19;1kg;1;NA;NA;Back-und Kochzutaten;5979;bio, IM DEPOT;;;57;Pico/BioP;;;1;-1
+Meersalz fein;40.42;25kg;1;NA;NA;Back-und Kochzutaten;5980;bio;;;61;Pico/BioP;;;25;-1
+Kakaopulver;126.29;5kg;1;NA;NA;Back-und Kochzutaten;5981;bio, IM DEPOT;;;74;Pico/BioP;;;5;-1
+Kokosmilch (Claro Fair Trade);3.28;400g;1;NA;NA;Back-und Kochzutaten;5982;bio, IM DEPOT;;;500;Pico/BioP;;;;-1
+Hefe trocken;0.83;9g;1;NA;NA;Back-und Kochzutaten;5983;bio, IM DEPOT;;;19;Pico/BioP;;;;-1
+Hefe frisch 42g;0.79;42g;1;NA;NA;Back-und Kochzutaten;5984;bio;;;20;Pico/BioP;;;;-1
+Backpulver ohne Phosphat (8x10g);1.81;10g;1;NA;NA;Back-und Kochzutaten;5985;bio, IM DEPOT;;;21;Pico/BioP;;;;-1
+Heisse Schokolade (Pulver, Naturata);6.75;350g;1;NA;NA;Back-und Kochzutaten;5986;bio;;;401;Pico/BioP;;;;-1
+Kokosnussmus;135.27;5kg;1;NA;NA;Back-und Kochzutaten;5968;bio, IM DEPOT;;;75;Naturkostbar;;;5;-1
+Erdnussbutter;5.87;180g;1;NA;NA;Back-und Kochzutaten;5970;bio, IM DEPOT;;;22;Naturkostbar;;;;-1
+Trinkschokolade (Drops);23.12;1kg;1;NA;NA;Back-und Kochzutaten;5973;bio, IM DEPOT;;;40;Original Foods;;;1;-1
+Maisstärke glutenfrei;4.97;500g;1;NA;NA;Back-und Kochzutaten;5974;bio, IM DEPOT;;;23;Pico/BioP;;;0.5;-1
+Xylit Birkenzucker;17.68;1kg;1;NA;NA;Back-und Kochzutaten;5975;bio, IM DEPOT;;;33;Pico/BioP;;;1;-1
+Curry mild;21.03;1kg;1;NA;NA;Back-und Kochzutaten;5976;bio, IM DEPOT;;;35;Pico/BioP;;;1;-1
+Puderzucker/Staubzucker;21.45;5kg;1;NA;NA;Back-und Kochzutaten;5977;bio, IM DEPOT;;;36;Pico/BioP;;;5;-1
+Golden Light Zucker;76.09;15kg;1;NA;NA;Back-und Kochzutaten;5957;bio, IM DEPOT;;;501;Biofarm;;;15;-1
+Zucker weiss kristall;42.01;10kg;1;NA;NA;Back-und Kochzutaten;5958;bio, IM DEPOT;;;59;Biofarm;;;10;-1
+Senf fein;59.44;5kg;1;NA;NA;Back-und Kochzutaten;5959;bio, IM DEPOT;;;67;Biofarm;;;5;-1
+Senf grob;62.61;5kg;1;NA;NA;Back-und Kochzutaten;5960;bio, IM DEPOT;;;68;Biofarm;;;5;-1
+Vollrohrzucker;76.09;15kg;1;NA;NA;Back-und Kochzutaten;5961;bio, IM DEPOT;;;69;Biofarm;;;15;-1
+Honig 500g;20.61;500g;1;NA;NA;Back-und Kochzutaten;5965;bio, IM DEPOT;;;34;Gander;;;;-1
+Honig 250g;8.45;250g;1;NA;NA;Back-und Kochzutaten;5966;bio;;;481;Gander;;;;-1
+Kokosöl;132.1;4.63kg;1;NA;NA;Back-und Kochzutaten;5967;bio, IM DEPOT;;;25;Naturkostbar;;;4.63;-1
+Tomatensugo gegrilltes Gemüse (Terra Verde);3.84;290g;1;NA;NA;Antipasti und Eingelegtes;5947;bio;;;10;Pico/BioP;;;;-1
+Tomatensugo Basilikum (Terra Verde);3.53;290g;1;NA;NA;Antipasti und Eingelegtes;5949;bio;;;12;Pico/BioP;;;;-1
+Oliven schwarz in Olivenöl (Terra Verde);3.25;220g;1;NA;NA;Antipasti und Eingelegtes;5950;bio;;;14;Pico/BioP;;;;-1
+Pelati interi NO CAP;8.21;2.5kg;1;NA;NA;Antipasti und Eingelegtes;5951;bio;;;17;Pico/BioP;;;;-1
+Tomatenmark Glas;7.11;1kg;1;NA;NA;Antipasti und Eingelegtes;5952;bio, IM DEPOT;;;18;Pico/BioP;;;;-1
+Peperoni in Öl;5.75;280g;1;NA;NA;Antipasti und Eingelegtes;5953;bio, IM DEPOT;;;483;Pico/BioP;;;;-1
+Artischocken in Öl;8.64;280g;1;NA;NA;Antipasti und Eingelegtes;5954;bio, IM DEPOT;;;484;Pico/BioP;;;;-1
+Sauerkraut;5.28;250g;1;NA;NA;Antipasti und Eingelegtes;5955;bio, IM DEPOT;;;13;Pure Taste;;;;-1
+Kimchi;8.03;250g;1;NA;NA;Antipasti und Eingelegtes;5956;bio, IM DEPOT;;;16;Pure Taste;;;;-1
+Oliven mariniert (Korn.Haus);36.99;1kg;1;NA;NA;Antipasti und Eingelegtes;5937;bio, IM DEPOT;;;421;Korn.Haus;;;1;-1
+Pesto (Korn.Haus);7.03;1Stk;1;NA;NA;Antipasti und Eingelegtes;5938;bio, IM DEPOT;;;422;Korn.Haus;;;;-1
+Pelati Dose;1.81;400g Dose;1;NA;NA;Antipasti und Eingelegtes;5941;bio, IM DEPOT;;;3;Pico/BioP;;;;-1
+Oliven grün Nocellara in Lake, bio, 190g;4.07;190g;1;NA;NA;Antipasti und Eingelegtes;5943;bio;;;6;Pico/BioP;;;;-1
+Pesto vegan mit Basilikum (Terra Verde);3.53;120g;1;NA;NA;Antipasti und Eingelegtes;5944;bio;;;7;Pico/BioP;;;;-1
+Pesto Genovese (Terra Verde);3.04;120g;1;NA;NA;Antipasti und Eingelegtes;5945;bio;;;8;Pico/BioP;;;;-1
+Tomatensugo Bolognese Vegi (Terra Verde);3.53;290g;1;NA;NA;Antipasti und Eingelegtes;5946;bio;;;9;Pico/BioP;;;;-1
